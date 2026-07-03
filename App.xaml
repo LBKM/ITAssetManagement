@@ -1,0 +1,18 @@
+<Application x:Class="ITAssetManagement.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:conv="clr-namespace:ITAssetManagement.Converters">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Views/Theme.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+
+            <conv:StringToVisibilityConverter x:Key="StringToVisibility"/>
+            <conv:StatusToColorConverter x:Key="StatusToColor"/>
+            <conv:EnumToRuConverter x:Key="EnumToRu"/>
+            <conv:InverseBooleanConverter x:Key="InverseBoolean"/>
+            <BooleanToVisibilityConverter x:Key="BoolToVis"/>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

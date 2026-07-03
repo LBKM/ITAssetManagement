@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>ITAssetManagement</AssemblyName>
+    <RootNamespace>ITAssetManagement</RootNamespace>
+    <ApplicationIcon></ApplicationIcon>
+    <LangVersion>latest</LangVersion>
+    <Company>Ваша компания</Company>
+    <Product>IT Asset Management System</Product>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Данные и логи копируются в выходную папку при сборке -->
+    <None Include="Data\**\*.*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

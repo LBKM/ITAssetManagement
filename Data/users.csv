@@ -1,0 +1,4 @@
+﻿Id,Username,PasswordHash,Salt,FullName,Role,IsActive,LastLogin
+1,admin,5WITjiYj8YqhIL+74oBSL1dgAemQ5HlGro2pDNDzIzI=,xFYmMtTWSdQgOdMB0oM0bQ==,Администратор Системы,Administrator,1,
+2,manager,2+wtWWSKC1xWxUdpF+eU4aCtnROLzMMSAPotwZiKMBA=,9UgBwP8YBv/hEj+GJKHZgg==,Иванова Мария Сергеевна,Manager,1,
+3,viewer,GUBhmmc+G8MvYYRGj1NV23nv1Xp9fAymJG2I5FD41XU=,3C7ilBuQlo1WMDAAo5M1+g==,Петров Олег Иванович,Viewer,1,
